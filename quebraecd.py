@@ -44,7 +44,7 @@ if uploaded_file is not None:
             try:
                 zip_buffer = io.BytesIO()
                 
-                with zipfile.ZipFile(zip_buffer, "a", zipfile.ZIP_DEFLATED, False) as zip_file:
+                with zipfile.ZipFile(zip_buffer, "a", zipfile.ZIP_DEFLATED, True) as zip_file:
                     cabecalho = []
                     lendo_cabecalho = True
                     contador_arquivos = 1
